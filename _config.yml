@@ -21,6 +21,7 @@ defaults:
 
 # 公開サイトに含めないファイル
 exclude:
+  - AGENTS.md
   - CLAUDE.md
   - README.md
   - Gemfile
